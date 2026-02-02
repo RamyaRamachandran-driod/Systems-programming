@@ -1,2 +1,2 @@
 # Systems-programming
-Trying to learn systems programming 
+Learning the most robust system programming tools 
